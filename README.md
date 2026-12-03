@@ -1,2 +1,29 @@
-# BU7154-Group-06-code
-BU7154 Foundations of Business Analytics, Group 06: what makes an Amazon review helpful? (Industrial_and_Scientific vs Video_Games)
+# BU7154 Group 06 – What makes an online review helpful?
+
+BU7154 Foundations of Business Analytics, Trinity College Dublin (2026–27), Amazon Reviews project option.
+
+## Research question
+
+Do review signals predict helpfulness differently for search and experience products, and does emotional language help video game reviews but hurt industrial product reviews?
+
+## Data
+
+- Source: Amazon Reviews 2023 (McAuley Lab, UC San Diego), https://amazon-reviews-2023.github.io/
+- Categories: Industrial_and_Scientific (search product) and Video_Games (experience product)
+- A random sample of 20,000 reviews per category (reservoir sampling), drawn with the group seed BU7154G06
+- The raw and sampled data files are not stored in this repository because of their size. Running the notebooks with the same seed reproduces the samples exactly.
+
+## Files
+
+| File | Steps | Content |
+|---|---|---|
+| Data1_Steps1-4_Industrial_and_Scientific.ipynb | 1, 2, 4 | Download, sampling, pilot file and review features, executed for Industrial_and_Scientific |
+| Data1_Steps1-4_Video_Games.ipynb | 1, 2, 4 | The same steps, executed for Video_Games |
+
+Further notebooks (text variables, count models, robustness check and category comparison) will be added as the project progresses.
+
+## How to reproduce
+
+1. Open a notebook in Google Colab.
+2. Upload Warriner_VAD_Lexicon.xlsx to MyDrive/reviews_project in Google Drive.
+3. Set CATEGORY in the Settings cell (SEED = "BU7154G06") and run all cells.
