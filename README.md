@@ -19,8 +19,10 @@ Do review signals predict helpfulness differently for search and experience prod
 |---|---|---|
 | Data1_Steps1-4_Industrial_and_Scientific.ipynb | 1, 2, 4 | Download, sampling, pilot file and review features, executed for Industrial_and_Scientific |
 | Data1_Steps1-4_Video_Games.ipynb | 1, 2, 4 | The same steps, executed for Video_Games |
+| Data2_Step4b_Text_Variables.ipynb | 4b | Text-mining variables (usage_time, detail_rate, two_sided) for both categories, validation against blind GenAI and human coding, diagnostic logit |
+| Step4b_validation_*.xlsx / .csv | 4b | Validation evidence: blind sample, GenAI codes, answer key and agreement results |
 
-Further notebooks (text variables, count models, robustness check and category comparison) will be added as the project progresses.
+Further notebooks (count models, robustness check and category comparison) will be added as the project progresses.
 
 ## How to reproduce
 
