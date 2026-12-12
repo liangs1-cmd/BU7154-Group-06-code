@@ -20,9 +20,10 @@ Do review signals predict helpfulness differently for search and experience prod
 | Data1_Steps1-4_Industrial_and_Scientific.ipynb | 1, 2, 4 | Download, sampling, pilot file and review features, executed for Industrial_and_Scientific |
 | Data1_Steps1-4_Video_Games.ipynb | 1, 2, 4 | The same steps, executed for Video_Games |
 | Data2_Step4b_Text_Variables.ipynb | 4b | Text-mining variables (usage_time, detail_rate, two_sided) for both categories, validation against blind GenAI and human coding, diagnostic logit |
+| Analysis1_Steps5-6.ipynb | 5, 6 | Poisson and Negative Binomial count models of helpful votes with the Data 2 text variables, for both categories |
+| BU7154_Group06_Analysis2.ipynb | 7, extension | Logistic regression for highly helpful reviews (Step 7) and Negative Binomial models with category interactions (extension) |
 | Step4b_validation_*.xlsx / .csv, Step4b_holdout_human.xlsx, Step4b_flagged_check.xlsx | 4b | Validation evidence: blind sample, GenAI codes, answer key, agreement results, human coding of 60 hold-out reviews and a check of 120 flagged reviews |
 
-Further notebooks (count models, robustness check and category comparison) will be added as the project progresses.
 
 ## How to reproduce
 
