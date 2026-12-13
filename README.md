@@ -27,6 +27,8 @@ Do review signals predict helpfulness differently for search and experience prod
 
 ## How to reproduce
 
-1. Open a notebook in Google Colab.
-2. Upload Warriner_VAD_Lexicon.xlsx to MyDrive/reviews_project in Google Drive.
-3. Set CATEGORY in the Settings cell (SEED = "BU7154G06") and run all cells.
+Run the notebooks in this order in Google Colab (seed BU7154G06 throughout):
+
+1. **Data1_Steps1-4_*.ipynb**: upload Warriner_VAD_Lexicon.xlsx to MyDrive/reviews_project, set CATEGORY in the Settings cell and run all cells. Output: `<category>_features.csv`.
+2. **Data2_Step4b_Text_Variables.ipynb**: upload the two `_features.csv` files, `Step4b_validation_ai.xlsx` and `Step4b_holdout_human.xlsx` to the Colab Files panel and run all cells. Output: `<category>_features_4b.csv`.
+3. **Analysis1_Steps5-6.ipynb** and **BU7154_Group06_Analysis2.ipynb**: upload the two `_features_4b.csv` files and run all cells.
